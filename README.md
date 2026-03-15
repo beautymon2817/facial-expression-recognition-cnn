@@ -1,4 +1,4 @@
-# Facial Expression Recognition (FER) using CNN
+# Real-Time Facial Expression Recognition (FER)
 
 A **Facial Expression Recognition System** built using a custom **Convolutional Neural Network (CNN)**
 

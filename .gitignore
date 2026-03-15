@@ -1,0 +1,18 @@
+# datasets
+*.csv
+
+# trained models
+*.h5
+*.keras
+*.weights
+
+# jupyter
+.ipynb_checkpoints
+
+# python
+__pycache__/
+*.pyc
+
+# env
+env/
+venv/
